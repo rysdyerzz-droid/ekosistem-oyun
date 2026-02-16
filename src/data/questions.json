@@ -1,0 +1,302 @@
+[
+  {
+    "id": "q1",
+    "text": "Ekosistem nedir?",
+    "topic": "ekosistem",
+    "options": [
+      { "id": "q1a", "text": "Canlıların birbirleriyle ve çevreleriyle etkileşim içinde olduğu bir sistem" },
+      { "id": "q1b", "text": "Sadece bitkilerin yaşadığı alan" },
+      { "id": "q1c", "text": "Sadece hayvanların yaşadığı alan" },
+      { "id": "q1d", "text": "Sadece suyun bulunduğu alan" }
+    ],
+    "correctAnswerId": "q1a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q2",
+    "text": "Abiyotik faktörler hangileridir?",
+    "topic": "abiyotik_faktörler",
+    "options": [
+      { "id": "q2a", "text": "Su, toprak, hava, ışık, sıcaklık" },
+      { "id": "q2b", "text": "Bitkiler, hayvanlar, mantarlar" },
+      { "id": "q2c", "text": "Sadece canlılar" },
+      { "id": "q2d", "text": "Sadece hayvanlar" }
+    ],
+    "correctAnswerId": "q2a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q3",
+    "text": "Biyotik faktörler nelerdir?",
+    "topic": "biyotik_faktörler",
+    "options": [
+      { "id": "q3a", "text": "Ekosistemde yaşayan tüm canlılar" },
+      { "id": "q3b", "text": "Sadece su ve toprak" },
+      { "id": "q3c", "text": "Sadece hava ve ışık" }
+    ],
+    "correctAnswerId": "q3a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q4",
+    "text": "Canlılar için su neden önemlidir?",
+    "topic": "canlılar_ve_su",
+    "options": [
+      { "id": "q4a", "text": "Yaşamsal faaliyetler için gereklidir" },
+      { "id": "q4b", "text": "Sadece içmek için gereklidir" },
+      { "id": "q4c", "text": "Hiçbir önemi yoktur" },
+      { "id": "q4d", "text": "Sadece bitkiler için önemlidir" }
+    ],
+    "correctAnswerId": "q4a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q5",
+    "text": "Toprak canlılar için neden önemlidir?",
+    "topic": "toprak_ve_canlılar",
+    "options": [
+      { "id": "q5a", "text": "Besin ve barınak sağlar" },
+      { "id": "q5b", "text": "Sadece renk verir" },
+      { "id": "q5c", "text": "Hiçbir işlevi yoktur" }
+    ],
+    "correctAnswerId": "q5a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q6",
+    "text": "Tüketiciler hangi canlılardır?",
+    "topic": "tüketiciler",
+    "options": [
+      { "id": "q6a", "text": "Kendi besinini üretemeyen, başka canlıları yiyen organizmalar" },
+      { "id": "q6b", "text": "Fotosentez yapan canlılar" },
+      { "id": "q6c", "text": "Sadece bitkiler" },
+      { "id": "q6d", "text": "Sadece mantarlar" }
+    ],
+    "correctAnswerId": "q6a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q7",
+    "text": "Ayrıştırıcılar ne iş yapar?",
+    "topic": "ayrıştırıcılar",
+    "options": [
+      { "id": "q7a", "text": "Ölü organik maddeleri parçalayarak toprağa geri döndürür" },
+      { "id": "q7b", "text": "Fotosentez yapar" },
+      { "id": "q7c", "text": "Sadece avlanır" }
+    ],
+    "correctAnswerId": "q7a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q8",
+    "text": "Üreticiler kimlerdir?",
+    "topic": "üreticiler",
+    "options": [
+      { "id": "q8a", "text": "Fotosentez yaparak kendi besinini üreten canlılar (bitkiler)" },
+      { "id": "q8b", "text": "Sadece hayvanlar" },
+      { "id": "q8c", "text": "Sadece mantarlar" },
+      { "id": "q8d", "text": "Sadece bakteriler" }
+    ],
+    "correctAnswerId": "q8a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q9",
+    "text": "Ekosistemde enerji akışı nasıl gerçekleşir?",
+    "topic": "ekosistem",
+    "options": [
+      { "id": "q9a", "text": "Güneş → Üreticiler → Tüketiciler → Ayrıştırıcılar" },
+      { "id": "q9b", "text": "Tüketiciler → Üreticiler → Güneş" },
+      { "id": "q9c", "text": "Ayrıştırıcılar → Tüketiciler → Üreticiler" }
+    ],
+    "correctAnswerId": "q9a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q10",
+    "text": "Sıcaklık canlılar için neden önemli bir abiyotik faktördür?",
+    "topic": "abiyotik_faktörler",
+    "options": [
+      { "id": "q10a", "text": "Canlıların metabolik faaliyetlerini etkiler" },
+      { "id": "q10b", "text": "Sadece renk değişimine neden olur" },
+      { "id": "q10c", "text": "Hiçbir etkisi yoktur" },
+      { "id": "q10d", "text": "Sadece bitkileri etkiler" }
+    ],
+    "correctAnswerId": "q10a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q11",
+    "text": "Biyotik faktörler arasındaki ilişki türleri nelerdir?",
+    "topic": "biyotik_faktörler",
+    "options": [
+      { "id": "q11a", "text": "Rekabet, avlanma, simbiyoz, parazitlik" },
+      { "id": "q11b", "text": "Sadece avlanma" },
+      { "id": "q11c", "text": "Sadece rekabet" }
+    ],
+    "correctAnswerId": "q11a",
+    "difficulty": "zor"
+  },
+  {
+    "id": "q12",
+    "text": "Su döngüsü ekosistem için neden önemlidir?",
+    "topic": "canlılar_ve_su",
+    "options": [
+      { "id": "q12a", "text": "Suyun sürekli dolaşımını ve canlılara ulaşmasını sağlar" },
+      { "id": "q12b", "text": "Sadece denizleri doldurur" },
+      { "id": "q12c", "text": "Hiçbir önemi yoktur" },
+      { "id": "q12d", "text": "Sadece bitkilere yarar" }
+    ],
+    "correctAnswerId": "q12a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q13",
+    "text": "Topraktaki humus nedir?",
+    "topic": "toprak_ve_canlılar",
+    "options": [
+      { "id": "q13a", "text": "Ayrışmış organik maddelerden oluşan besin açısından zengin tabaka" },
+      { "id": "q13b", "text": "Sadece kum taneleri" },
+      { "id": "q13c", "text": "Sadece su" }
+    ],
+    "correctAnswerId": "q13a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q14",
+    "text": "Birinci derece tüketiciler hangileridir?",
+    "topic": "tüketiciler",
+    "options": [
+      { "id": "q14a", "text": "Otçul hayvanlar (bitki yiyenler)" },
+      { "id": "q14b", "text": "Etçil hayvanlar" },
+      { "id": "q14c", "text": "Ayrıştırıcılar" },
+      { "id": "q14d", "text": "Üreticiler" }
+    ],
+    "correctAnswerId": "q14a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q15",
+    "text": "Bakteriler ve mantarlar hangi grupta yer alır?",
+    "topic": "ayrıştırıcılar",
+    "options": [
+      { "id": "q15a", "text": "Ayrıştırıcılar" },
+      { "id": "q15b", "text": "Üreticiler" },
+      { "id": "q15c", "text": "Tüketiciler" }
+    ],
+    "correctAnswerId": "q15a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q16",
+    "text": "Fotosentez hangi canlılar tarafından yapılır?",
+    "topic": "üreticiler",
+    "options": [
+      { "id": "q16a", "text": "Yeşil bitkiler ve bazı bakteriler" },
+      { "id": "q16b", "text": "Sadece hayvanlar" },
+      { "id": "q16c", "text": "Sadece mantarlar" },
+      { "id": "q16d", "text": "Tüm canlılar" }
+    ],
+    "correctAnswerId": "q16a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q17",
+    "text": "Bir ekosistemde besin zinciri nedir?",
+    "topic": "ekosistem",
+    "options": [
+      { "id": "q17a", "text": "Canlılar arasındaki beslenme ilişkilerini gösteren sıralama" },
+      { "id": "q17b", "text": "Sadece bitkilerin dizilişi" },
+      { "id": "q17c", "text": "Sadece hayvanların dizilişi" }
+    ],
+    "correctAnswerId": "q17a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q18",
+    "text": "Işık canlılar için neden önemlidir?",
+    "topic": "abiyotik_faktörler",
+    "options": [
+      { "id": "q18a", "text": "Fotosentez için gereklidir ve canlıların davranışlarını etkiler" },
+      { "id": "q18b", "text": "Sadece aydınlatma sağlar" },
+      { "id": "q18c", "text": "Hiçbir önemi yoktur" },
+      { "id": "q18d", "text": "Sadece renk verir" }
+    ],
+    "correctAnswerId": "q18a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q19",
+    "text": "Simbiyoz ilişkisi nedir?",
+    "topic": "biyotik_faktörler",
+    "options": [
+      { "id": "q19a", "text": "İki farklı türün karşılıklı yarar sağlayarak birlikte yaşaması" },
+      { "id": "q19b", "text": "Bir canlının diğerini avlaması" },
+      { "id": "q19c", "text": "Canlıların rekabet etmesi" }
+    ],
+    "correctAnswerId": "q19a",
+    "difficulty": "zor"
+  },
+  {
+    "id": "q20",
+    "text": "Sucul ekosistemler hangileridir?",
+    "topic": "canlılar_ve_su",
+    "options": [
+      { "id": "q20a", "text": "Göller, nehirler, denizler, okyanuslar" },
+      { "id": "q20b", "text": "Ormanlar ve çöller" },
+      { "id": "q20c", "text": "Sadece çöller" }
+    ],
+    "correctAnswerId": "q20a",
+    "difficulty": "kolay"
+  },
+  {
+    "id": "q21",
+    "text": "Toprak erozyonu nedir?",
+    "topic": "toprak_ve_canlılar",
+    "options": [
+      { "id": "q21a", "text": "Toprağın rüzgar ve su ile aşınması ve taşınması" },
+      { "id": "q21b", "text": "Toprağın daha verimli hale gelmesi" },
+      { "id": "q21c", "text": "Toprağın renk değiştirmesi" },
+      { "id": "q21d", "text": "Toprağın daha sert olması" }
+    ],
+    "correctAnswerId": "q21a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q22",
+    "text": "İkinci derece tüketiciler hangileridir?",
+    "topic": "tüketiciler",
+    "options": [
+      { "id": "q22a", "text": "Otçul hayvanları yiyen etçil hayvanlar" },
+      { "id": "q22b", "text": "Sadece bitki yiyenler" },
+      { "id": "q22c", "text": "Sadece ayrıştırıcılar" }
+    ],
+    "correctAnswerId": "q22a",
+    "difficulty": "orta"
+  },
+  {
+    "id": "q23",
+    "text": "Ayrıştırıcılar olmasa ne olurdu?",
+    "topic": "ayrıştırıcılar",
+    "options": [
+      { "id": "q23a", "text": "Ölü canlılar birikirdi ve besin döngüsü bozulurdu" },
+      { "id": "q23b", "text": "Hiçbir şey değişmezdi" },
+      { "id": "q23c", "text": "Daha fazla canlı olurdu" },
+      { "id": "q23d", "text": "Sadece bitkiler etkilenirdi" }
+    ],
+    "correctAnswerId": "q23a",
+    "difficulty": "zor"
+  },
+  {
+    "id": "q24",
+    "text": "Klorofil nedir ve nerede bulunur?",
+    "topic": "üreticiler",
+    "options": [
+      { "id": "q24a", "text": "Bitkilerde bulunan, fotosentez için gerekli yeşil pigment" },
+      { "id": "q24b", "text": "Hayvanlarda bulunan bir protein" },
+      { "id": "q24c", "text": "Toprakta bulunan bir mineral" }
+    ],
+    "correctAnswerId": "q24a",
+    "difficulty": "orta"
+  }
+]
